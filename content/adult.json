@@ -1,0 +1,643 @@
+{
+  "page": "adult",
+  "title": "For Adults - Child and Wellness Care",
+  "meta_description": "List of all the endocrine and other services",
+  "canonical": "https://childandwellnesscare.com/endocrine-and-other/",
+  "headings": [
+    {
+      "tag": "h2",
+      "text": "Endocrine and other services"
+    },
+    {
+      "tag": "h1",
+      "text": "Diabetes Care"
+    },
+    {
+      "tag": "h1",
+      "text": "Hypertension / Blood Pressure"
+    },
+    {
+      "tag": "h1",
+      "text": "Respiratory Diseases"
+    },
+    {
+      "tag": "h1",
+      "text": "Thyroid Care"
+    },
+    {
+      "tag": "h1",
+      "text": "Gastrointestinal Diseases"
+    },
+    {
+      "tag": "h1",
+      "text": "Cardiology"
+    },
+    {
+      "tag": "h1",
+      "text": "Emergency and Critical Care"
+    },
+    {
+      "tag": "h2",
+      "text": "Quick Links"
+    },
+    {
+      "tag": "h2",
+      "text": "Services"
+    },
+    {
+      "tag": "h2",
+      "text": "Recent news"
+    },
+    {
+      "tag": "h2",
+      "text": "Growing Up Healthy: The Importance of Proactive Healthcare for Kids by the Best Child Specialist in Kolkata"
+    },
+    {
+      "tag": "h2",
+      "text": "Nurturing Tomorrow: The Best Way to Ensure Holistic Well-Being of Your Little One!"
+    },
+    {
+      "tag": "h2",
+      "text": "Seasonal Flu: Symptoms and When to call a doctor( Dr. Sovana Hoque, The Best Child Specialist in Kolkata)"
+    }
+  ],
+  "blocks": [
+    {
+      "tag": "li",
+      "text": "childandwellnesscare@gmail.com"
+    },
+    {
+      "tag": "li",
+      "text": "8017315512"
+    },
+    {
+      "tag": "li",
+      "text": "7076288135"
+    },
+    {
+      "tag": "li",
+      "text": "Home"
+    },
+    {
+      "tag": "li",
+      "text": "About Clinic"
+    },
+    {
+      "tag": "li",
+      "text": "Services For Adults For Child Child Vaccination"
+    },
+    {
+      "tag": "li",
+      "text": "For Adults"
+    },
+    {
+      "tag": "li",
+      "text": "For Child"
+    },
+    {
+      "tag": "li",
+      "text": "Child Vaccination"
+    },
+    {
+      "tag": "li",
+      "text": "Blog"
+    },
+    {
+      "tag": "li",
+      "text": "Gallery"
+    },
+    {
+      "tag": "li",
+      "text": "Contact"
+    },
+    {
+      "tag": "li",
+      "text": "About Us"
+    },
+    {
+      "tag": "li",
+      "text": "Services"
+    },
+    {
+      "tag": "li",
+      "text": "Pediatric Services"
+    },
+    {
+      "tag": "li",
+      "text": "Endocrine & other"
+    },
+    {
+      "tag": "li",
+      "text": "Doctor"
+    },
+    {
+      "tag": "h2",
+      "text": "Endocrine and other services"
+    },
+    {
+      "tag": "p",
+      "text": "List of all the endocrine and other services"
+    },
+    {
+      "tag": "h1",
+      "text": "Diabetes Care"
+    },
+    {
+      "tag": "li",
+      "text": "Type 1 diabetes"
+    },
+    {
+      "tag": "li",
+      "text": "Type 2 diabetes"
+    },
+    {
+      "tag": "li",
+      "text": "Lifestyle improvement"
+    },
+    {
+      "tag": "li",
+      "text": "Obesity"
+    },
+    {
+      "tag": "li",
+      "text": "Diabetes diet consultation"
+    },
+    {
+      "tag": "li",
+      "text": "Hormonal problems"
+    },
+    {
+      "tag": "h1",
+      "text": "Hypertension / Blood Pressure"
+    },
+    {
+      "tag": "li",
+      "text": "Diagnosis"
+    },
+    {
+      "tag": "li",
+      "text": "Treatment"
+    },
+    {
+      "tag": "li",
+      "text": "Preventive consultations"
+    },
+    {
+      "tag": "li",
+      "text": "Dietary consultation"
+    },
+    {
+      "tag": "h1",
+      "text": "Respiratory Diseases"
+    },
+    {
+      "tag": "li",
+      "text": "Asthma"
+    },
+    {
+      "tag": "li",
+      "text": "Cystic Fibrosis"
+    },
+    {
+      "tag": "li",
+      "text": "Lung Cancer"
+    },
+    {
+      "tag": "li",
+      "text": "Bronchitis"
+    },
+    {
+      "tag": "li",
+      "text": "Tuberculosis"
+    },
+    {
+      "tag": "li",
+      "text": "Pneumonia"
+    },
+    {
+      "tag": "h1",
+      "text": "Thyroid Care"
+    },
+    {
+      "tag": "li",
+      "text": "Treat hypothyroidism"
+    },
+    {
+      "tag": "li",
+      "text": "Treat hyperthyroidism"
+    },
+    {
+      "tag": "li",
+      "text": "Prevent gross metabolic problems"
+    },
+    {
+      "tag": "li",
+      "text": "Prevent multi organ dysfunction"
+    },
+    {
+      "tag": "h1",
+      "text": "Gastrointestinal Diseases"
+    },
+    {
+      "tag": "li",
+      "text": "Celiac disease"
+    },
+    {
+      "tag": "li",
+      "text": "Gastritis"
+    },
+    {
+      "tag": "li",
+      "text": "Bowl Syndrome"
+    },
+    {
+      "tag": "li",
+      "text": "Gastroesophageal Reflux Disease (GERD)"
+    },
+    {
+      "tag": "li",
+      "text": "Peptic ulcer"
+    },
+    {
+      "tag": "h1",
+      "text": "Cardiology"
+    },
+    {
+      "tag": "li",
+      "text": "Coronary artery disease"
+    },
+    {
+      "tag": "li",
+      "text": "Arrhythmia"
+    },
+    {
+      "tag": "li",
+      "text": "Pericardial disease"
+    },
+    {
+      "tag": "li",
+      "text": "Aorta disease"
+    },
+    {
+      "tag": "li",
+      "text": "Congenital heart disease"
+    },
+    {
+      "tag": "li",
+      "text": "Vascular diseases"
+    },
+    {
+      "tag": "h1",
+      "text": "Emergency and Critical Care"
+    },
+    {
+      "tag": "li",
+      "text": "Diagnosis and consultation"
+    },
+    {
+      "tag": "li",
+      "text": "treatment"
+    },
+    {
+      "tag": "p",
+      "text": "Child and Wellness Care is a trusted pediatric and family healthcare clinic offering comprehensive medical services in Kolkata."
+    },
+    {
+      "tag": "li",
+      "text": "BMC-276/23/12, Hatiara, Newtown, Kolkata, West Bengal 700157 (Behind New Nandy Pharmacy)"
+    },
+    {
+      "tag": "h2",
+      "text": "Quick Links"
+    },
+    {
+      "tag": "h2",
+      "text": "Services"
+    },
+    {
+      "tag": "li",
+      "text": "Vaccination Services"
+    },
+    {
+      "tag": "h2",
+      "text": "Recent news"
+    },
+    {
+      "tag": "li",
+      "text": "All Post"
+    },
+    {
+      "tag": "h2",
+      "text": "Growing Up Healthy: The Importance of Proactive Healthcare for Kids by the Best Child Specialist in Kolkata"
+    },
+    {
+      "tag": "h2",
+      "text": "Nurturing Tomorrow: The Best Way to Ensure Holistic Well-Being of Your Little One!"
+    },
+    {
+      "tag": "h2",
+      "text": "Seasonal Flu: Symptoms and When to call a doctor( Dr. Sovana Hoque, The Best Child Specialist in Kolkata)"
+    },
+    {
+      "tag": "p",
+      "text": "© Copyright Dr. Sovana Hoque Clinic All Rights Reserved Designed by All Digital Ideas"
+    },
+    {
+      "tag": "p",
+      "text": "Book Your Appointment Now"
+    },
+    {
+      "tag": "p",
+      "text": "Name *"
+    },
+    {
+      "tag": "p",
+      "text": "Phone *"
+    },
+    {
+      "tag": "p",
+      "text": "Doctor * Select Option Dr. Sovana Hoque (Pediatrician, MBBS MD) Dr. Murshed Alam (Medicine Specialist)"
+    },
+    {
+      "tag": "p",
+      "text": "Consultation Type * Select Option OPD (At Clinic) OPD (Online) Vaccination"
+    },
+    {
+      "tag": "p",
+      "text": "Message"
+    },
+    {
+      "tag": "p",
+      "text": "[reCAPTCHA]"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://childandwellnesscare.com/wp-content/uploads/2026/02/cropped-image_2026-02-03_115137297.png",
+      "best_src": "https://childandwellnesscare.com/wp-content/uploads/2026/02/cropped-image_2026-02-03_115137297.png",
+      "alt": "Logo",
+      "width": "339",
+      "height": "113",
+      "page": "adult"
+    },
+    {
+      "src": "https://childandwellnesscare.com/wp-content/uploads/2026/02/cropped-image_2026-02-03_115137297.png",
+      "best_src": "https://childandwellnesscare.com/wp-content/uploads/2026/02/cropped-image_2026-02-03_115137297.png",
+      "alt": "Logo",
+      "width": "339",
+      "height": "113",
+      "page": "adult"
+    },
+    {
+      "src": "https://childandwellnesscare.com/wp-content/uploads/2026/02/image_2026-02-03_115137297.png",
+      "best_src": "https://childandwellnesscare.com/wp-content/uploads/2026/02/image_2026-02-03_115137297.png",
+      "alt": "Logo",
+      "width": "341",
+      "height": "113",
+      "page": "adult"
+    },
+    {
+      "src": "https://childandwellnesscare.com/wp-content/uploads/2026/02/imgi_5_Diabetes.jpeg",
+      "best_src": "https://childandwellnesscare.com/wp-content/uploads/2026/02/imgi_5_Diabetes.jpeg",
+      "alt": "Diabetes",
+      "width": "1024",
+      "height": "780",
+      "page": "adult"
+    },
+    {
+      "src": "https://childandwellnesscare.com/wp-content/uploads/2026/02/imgi_6_Bloof-pressure-and-hypertension.jpeg",
+      "best_src": "https://childandwellnesscare.com/wp-content/uploads/2026/02/imgi_6_Bloof-pressure-and-hypertension.jpeg",
+      "alt": "Bloof pressure and hypertension",
+      "width": "1024",
+      "height": "780",
+      "page": "adult"
+    },
+    {
+      "src": "https://childandwellnesscare.com/wp-content/uploads/2026/02/imgi_8_Respiratory.jpeg",
+      "best_src": "https://childandwellnesscare.com/wp-content/uploads/2026/02/imgi_8_Respiratory.jpeg",
+      "alt": "",
+      "width": "1024",
+      "height": "780",
+      "page": "adult"
+    },
+    {
+      "src": "https://childandwellnesscare.com/wp-content/uploads/2026/02/imgi_7_thyroid.jpg",
+      "best_src": "https://childandwellnesscare.com/wp-content/uploads/2026/02/imgi_7_thyroid.jpg",
+      "alt": "Thyroid",
+      "width": "1024",
+      "height": "780",
+      "page": "adult"
+    },
+    {
+      "src": "https://childandwellnesscare.com/wp-content/uploads/2026/02/imgi_9_gastro-1.jpeg",
+      "best_src": "https://childandwellnesscare.com/wp-content/uploads/2026/02/imgi_9_gastro-1.jpeg",
+      "alt": "Gastro",
+      "width": "1024",
+      "height": "780",
+      "page": "adult"
+    },
+    {
+      "src": "https://childandwellnesscare.com/wp-content/uploads/2026/02/imgi_10_Cardio.jpeg",
+      "best_src": "https://childandwellnesscare.com/wp-content/uploads/2026/02/imgi_10_Cardio.jpeg",
+      "alt": "Cardio",
+      "width": "1024",
+      "height": "780",
+      "page": "adult"
+    },
+    {
+      "src": "https://childandwellnesscare.com/wp-content/uploads/2026/02/imgi_11_emergency-and-critical-care.jpeg",
+      "best_src": "https://childandwellnesscare.com/wp-content/uploads/2026/02/imgi_11_emergency-and-critical-care.jpeg",
+      "alt": "Emergency and Critical Care",
+      "width": "1024",
+      "height": "780",
+      "page": "adult"
+    },
+    {
+      "src": "https://childandwellnesscare.com/wp-content/uploads/2026/02/Airbrush-IMAGE-ENHANCER-1770450817854-1770450817854-removebg-preview.png",
+      "best_src": "https://childandwellnesscare.com/wp-content/uploads/2026/02/Airbrush-IMAGE-ENHANCER-1770450817854-1770450817854-removebg-preview.png",
+      "alt": "",
+      "width": null,
+      "height": null,
+      "page": "adult"
+    },
+    {
+      "src": "https://childandwellnesscare.com/wp-content/uploads/2026/09/Best-Child-Specialist-in-Kolkata.png",
+      "best_src": "https://childandwellnesscare.com/wp-content/uploads/2026/09/Best-Child-Specialist-in-Kolkata.png",
+      "alt": "Growing Up Healthy: The Importance of Proactive Healthcare for Kids by the Best Child Specialist in Kolkata",
+      "width": null,
+      "height": null,
+      "page": "adult"
+    },
+    {
+      "src": "https://childandwellnesscare.com/wp-content/uploads/2026/06/ChatGPT-Image-Jun-23-2026-12_03_17-PM.png",
+      "best_src": "https://childandwellnesscare.com/wp-content/uploads/2026/06/ChatGPT-Image-Jun-23-2026-12_03_17-PM.png",
+      "alt": "Best Pediatrician in Kolkata",
+      "width": null,
+      "height": null,
+      "page": "adult"
+    },
+    {
+      "src": "https://childandwellnesscare.com/wp-content/uploads/2026/02/image_2026-02-09_151919321.png",
+      "best_src": "https://childandwellnesscare.com/wp-content/uploads/2026/02/image_2026-02-09_151919321.png",
+      "alt": "Flu",
+      "width": null,
+      "height": null,
+      "page": "adult"
+    }
+  ],
+  "special_links": [
+    {
+      "text": "childandwellnesscare@gmail.com",
+      "href": "mailto:childandwellnesscare@gmail.com"
+    },
+    {
+      "text": "Facebook",
+      "href": "https://www.facebook.com/childandwellnesscare"
+    },
+    {
+      "text": "Youtube",
+      "href": "https://www.youtube.com/@dr-sovana-haque"
+    },
+    {
+      "text": "Facebook",
+      "href": "https://www.facebook.com/childandwellnesscare"
+    },
+    {
+      "text": "Youtube",
+      "href": "https://www.youtube.com/@dr-sovana-haque"
+    },
+    {
+      "text": "childandwellnesscare@gmail.com",
+      "href": "mailto:childandwellnesscare@gmail.com"
+    },
+    {
+      "text": "Facebook",
+      "href": "https://www.facebook.com/childandwellnesscare"
+    },
+    {
+      "text": "Youtube",
+      "href": "https://www.youtube.com/@dr-sovana-haque"
+    },
+    {
+      "text": "",
+      "href": "tel:javascript:void(0);"
+    },
+    {
+      "text": "Call Now",
+      "href": "tel:javascript:void(0);"
+    }
+  ],
+  "blog_links": [],
+  "staging_refs_count": 0,
+  "schemas": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": [
+            "Person",
+            "Organization"
+          ],
+          "@id": "https://childandwellnesscare.com/#person",
+          "name": "Child and Wellness Care",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://childandwellnesscare.com/#logo",
+            "url": "https://childandwellnesscare.com/wp-content/uploads/2026/02/cropped-image_2026-02-03_115137297.png",
+            "contentUrl": "https://childandwellnesscare.com/wp-content/uploads/2026/02/cropped-image_2026-02-03_115137297.png",
+            "caption": "Child and Wellness Care",
+            "inLanguage": "en-US",
+            "width": "339",
+            "height": "113"
+          },
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://childandwellnesscare.com/#logo",
+            "url": "https://childandwellnesscare.com/wp-content/uploads/2026/02/cropped-image_2026-02-03_115137297.png",
+            "contentUrl": "https://childandwellnesscare.com/wp-content/uploads/2026/02/cropped-image_2026-02-03_115137297.png",
+            "caption": "Child and Wellness Care",
+            "inLanguage": "en-US",
+            "width": "339",
+            "height": "113"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://childandwellnesscare.com/#website",
+          "url": "https://childandwellnesscare.com",
+          "name": "Child and Wellness Care",
+          "alternateName": "Child and Wellness Care",
+          "publisher": {
+            "@id": "https://childandwellnesscare.com/#person"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ImageObject",
+          "@id": "https://childandwellnesscare.com/wp-content/uploads/2026/02/imgi_5_Diabetes.jpeg",
+          "url": "https://childandwellnesscare.com/wp-content/uploads/2026/02/imgi_5_Diabetes.jpeg",
+          "width": "1024",
+          "height": "780",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://childandwellnesscare.com/endocrine-and-other/#webpage",
+          "url": "https://childandwellnesscare.com/endocrine-and-other/",
+          "name": "For Adults - Child and Wellness Care",
+          "datePublished": "2026-02-05T09:47:07+00:00",
+          "dateModified": "2026-02-28T06:12:04+00:00",
+          "isPartOf": {
+            "@id": "https://childandwellnesscare.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://childandwellnesscare.com/wp-content/uploads/2026/02/imgi_5_Diabetes.jpeg"
+          },
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://childandwellnesscare.com/author/alldigitalideasgmail-com/",
+          "name": "alldigitalideas@gmail.com",
+          "url": "https://childandwellnesscare.com/author/alldigitalideasgmail-com/",
+          "image": {
+            "@type": "ImageObject",
+            "@id": "https://secure.gravatar.com/avatar/03ea49dba3158fce375ab8e6e7720a64aebee2002e2d1fca4977b1fbfcd9cf9b?s=96&amp;d=mm&amp;r=g",
+            "url": "https://secure.gravatar.com/avatar/03ea49dba3158fce375ab8e6e7720a64aebee2002e2d1fca4977b1fbfcd9cf9b?s=96&amp;d=mm&amp;r=g",
+            "caption": "alldigitalideas@gmail.com",
+            "inLanguage": "en-US"
+          },
+          "sameAs": [
+            "https://childandwellnesscare.com"
+          ]
+        },
+        {
+          "@type": "Article",
+          "headline": "For Adults - Child and Wellness Care",
+          "datePublished": "2026-02-05T09:47:07+00:00",
+          "dateModified": "2026-02-28T06:12:04+00:00",
+          "author": {
+            "@id": "https://childandwellnesscare.com/author/alldigitalideasgmail-com/",
+            "name": "alldigitalideas@gmail.com"
+          },
+          "publisher": {
+            "@id": "https://childandwellnesscare.com/#person"
+          },
+          "description": "List of all the endocrine and other services",
+          "name": "For Adults - Child and Wellness Care",
+          "@id": "https://childandwellnesscare.com/endocrine-and-other/#richSnippet",
+          "isPartOf": {
+            "@id": "https://childandwellnesscare.com/endocrine-and-other/#webpage"
+          },
+          "image": {
+            "@id": "https://childandwellnesscare.com/wp-content/uploads/2026/02/imgi_5_Diabetes.jpeg"
+          },
+          "inLanguage": "en-US",
+          "mainEntityOfPage": {
+            "@id": "https://childandwellnesscare.com/endocrine-and-other/#webpage"
+          }
+        }
+      ]
+    }
+  ]
+}

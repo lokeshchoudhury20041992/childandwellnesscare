@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js build output
+.next/
+out/
+build/
+
+# Environment variables
+.env
+.env*.local
+
+# macOS / editor files
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Local study / screenshot verification artifacts (do not push reference assets)
+reference/
+verify/
+clinic-redesign-skill.zip

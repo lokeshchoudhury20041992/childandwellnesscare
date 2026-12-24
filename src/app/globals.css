@@ -1,0 +1,157 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Child and Wellness Care palette — zero black, zero brown */
+  --color-white: #FFFFFF;
+  --color-sky: #EAF5F8;
+  --color-sky-accent: #BFE3F5;
+  --color-blush: #FDF1EC;
+  --color-navy: #143A5A;
+  --color-navy-hover: #0E2B44;
+  --color-navy-muted: #355570;
+  --color-border: #D6E1E8;
+  --color-teal: #1C8C8C;
+
+  /* Measured Skin Laundry typography pairing (free Google Fonts equivalents) */
+  --font-display: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-sans: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #FFFFFF;
+    color: #143A5A;
+    font-family: var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    -webkit-tap-highlight-color: rgba(20, 58, 90, 0.08);
+  }
+
+  body {
+    background-color: #FFFFFF;
+    color: #143A5A;
+    overflow-x: clip;
+  }
+
+  h1, h2, .font-display {
+    font-family: var(--font-cormorant), Georgia, "Times New Roman", serif;
+    font-weight: 300;
+    line-height: 1.03;
+    text-wrap: balance;
+  }
+
+  section[id] {
+    scroll-margin-top: 120px;
+  }
+
+  :focus-visible {
+    outline: 2px solid #143A5A;
+    outline-offset: 2px;
+  }
+
+  button, a {
+    touch-action: manipulation;
+  }
+
+  select {
+    background-color: #FFFFFF;
+    color: #143A5A;
+  }
+}
+
+/* Skin Laundry editorial button primitives */
+.sl-btn-navy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 52px;
+  padding: 0 32px;
+  border-radius: 4px;
+  background-color: #143A5A;
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1;
+  transition: background-color 220ms ease, opacity 220ms ease;
+}
+
+.sl-btn-navy:hover {
+  background-color: #0E2B44;
+}
+
+.sl-btn-white {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 52px;
+  padding: 0 32px;
+  border-radius: 4px;
+  background-color: #FFFFFF;
+  color: #143A5A;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1;
+  transition: background-color 220ms ease, opacity 220ms ease;
+}
+
+.sl-btn-white:hover {
+  background-color: #EAF5F8;
+}
+
+.sl-btn-outline-navy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 52px;
+  padding: 0 32px;
+  border-radius: 4px;
+  border: 1px solid #143A5A;
+  background-color: transparent;
+  color: #143A5A;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1;
+  transition: background-color 220ms ease, color 220ms ease;
+}
+
+.sl-btn-outline-navy:hover {
+  background-color: #143A5A;
+  color: #FFFFFF;
+}
+
+/* Signature horizontal rule accent */
+.sl-accent-rule {
+  display: block;
+  width: 140px;
+  height: 2px;
+  background-color: #BFE3F5;
+}
+
+/* Form validation state */
+.sl-input:user-invalid,
+.sl-input.field-invalid {
+  border-color: #B32E20;
+  background-color: #FDF1EC;
+}
+
+/* Hide scrollbars cleanly for horizontal carousels */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
